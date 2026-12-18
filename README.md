@@ -168,3 +168,11 @@ Hans SafeDoc is a desktop-only Obsidian plugin for reviewing and pseudonymizing 
 - Detection can miss names, organizations, and context-specific identifiers. Manual review is always required and does not constitute a legal determination of anonymization.
 - DOCX and XLSX use a narrow fail-closed profile. Macros, formulas, external content, tracked changes, and unknown OOXML structures are blocked.
 - PDF, legacy `.doc` and `.xls`, mobile Obsidian, and unsupported formats are not processed directly.
+
+---
+
+**作者** 林思翰 Hans Lin，AI 導演與開發者，AITerms.tw 開發者，Taiwan.md 主要貢獻者。[完整經歷](https://www.techhanlin.tw/about/)
+
+教學文章：[讓 Obsidian 文件安全上傳雲端](https://www.techhanlin.tw/ai-security-product-hans-safedoc/)
+
+**Author** Hans Lin (林思翰), AI director and developer, creator of AITerms.tw and key contributor to Taiwan.md. [About](https://www.techhanlin.tw/about-en/)
