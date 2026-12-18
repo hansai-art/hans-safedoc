@@ -171,8 +171,8 @@ Hans SafeDoc is a desktop-only Obsidian plugin for reviewing and pseudonymizing 
 
 ---
 
-**作者** 林思翰 Hans Lin，AI 導演與開發者，AITerms.tw 開發者，Taiwan.md 主要貢獻者。[完整經歷](https://www.techhanlin.tw/about/)
+**作者** 林思翰 Hans Lin，AI 導演與開發者，AITerms.tw 開發者，Taiwan.md 貢獻者。[完整經歷](https://www.techhanlin.tw/about/)
 
 教學文章：[讓 Obsidian 文件安全上傳雲端](https://www.techhanlin.tw/ai-security-product-hans-safedoc/)
 
-**Author** Hans Lin (林思翰), AI director and developer, creator of AITerms.tw and key contributor to Taiwan.md. [About](https://www.techhanlin.tw/about-en/)
+**Author** Hans Lin (林思翰), AI director and developer, creator of AITerms.tw and contributor to Taiwan.md. [About](https://www.techhanlin.tw/about-en/)
